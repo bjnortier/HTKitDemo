@@ -1,0 +1,15 @@
+{
+  "originHash" : "743011fa49995bb835516f77bbe4bcfcc1eabe8f5bef1b064ca45758b4f09db0",
+  "pins" : [
+    {
+      "identity" : "htkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/bjnortier/HTKit",
+      "state" : {
+        "revision" : "f649b2b22c64f5a2bc3cb5ccb5c94f3a3ec852ce",
+        "version" : "0.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
