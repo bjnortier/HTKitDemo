@@ -6,25 +6,24 @@
 //
 
 import Combine
-import SwiftUI
 import HTKit
-
+import SwiftUI
 
 struct TranscriptionView: View {
-    let transcription: HTObservableTranscription
+  let transcription: HTObservableTranscription
 
-    init(transcription: HTTranscription) {
-        self.transcription = HTObservableTranscription(transcription: transcription)
-    }
+  init(transcription: HTTranscription) {
+    self.transcription = HTObservableTranscription(transcription: transcription)
+  }
 
-    var body: some View {
-        VStack {
-            Text(transcription.text.isEmpty ? "..." : transcription.text)
-                .padding()
-        }
+  var body: some View {
+    VStack {
+      Text(transcription.text.isEmpty ? "..." : transcription.text)
+        .padding()
     }
+  }
 }
 
 #Preview {
-    TranscriptionView(transcription: HTTranscription())
+  TranscriptionView(transcription: HTTranscription())
 }

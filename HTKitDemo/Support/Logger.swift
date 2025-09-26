@@ -9,12 +9,12 @@ import Foundation
 import os
 
 extension Logger {
-    func error(_ error: Error) {
-        self.error("\(error.localizedDescription)")
-    }
+  func error(_ error: Error) {
+    self.error("\(error.localizedDescription)")
+  }
 }
 
 let logger = Logger(
-    subsystem: Bundle.main.bundleIdentifier!,
-    category: String(describing: "SwishDemo")
+  subsystem: Bundle.main.bundleIdentifier!,
+  category: String(describing: "SwishDemo")
 )
