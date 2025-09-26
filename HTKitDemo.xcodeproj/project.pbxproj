@@ -33,6 +33,7 @@
 		1700E4FB2DE4F442006947DD /* HTKitDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HTKitDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1700E5092DE4F443006947DD /* HTKitDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HTKitDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		1700E5132DE4F443006947DD /* HTKitDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HTKitDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1733D86A2E86D56B00EDFB65 /* .swift-format */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ".swift-format"; sourceTree = "<group>"; };
 		1750FAA22E474DB000D310C9 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
 		1750FAA42E474DC100D310C9 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -97,6 +98,7 @@
 		1700E4F22DE4F442006947DD = {
 			isa = PBXGroup;
 			children = (
+				1733D86A2E86D56B00EDFB65 /* .swift-format */,
 				1750FAA42E474DC100D310C9 /* README.md */,
 				1700E4FD2DE4F442006947DD /* HTKitDemo */,
 				1700E50C2DE4F443006947DD /* HTKitDemoTests */,

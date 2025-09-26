@@ -10,15 +10,15 @@ import SwiftUI
 
 @main
 struct SwishDemoApp: App {
-  var body: some Scene {
-    WindowGroup {
-      ContentView2()
+    var body: some Scene {
+        WindowGroup {
+            ContentView2()
+                #if os(macOS)
+            .padding()
+                #endif
+        }
         #if os(macOS)
-          .padding()
+        .windowResizability(.contentSize)
         #endif
     }
-    #if os(macOS)
-      .windowResizability(.contentSize)
-    #endif
-  }
 }
