@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/bjnortier/HTKit",
       "state" : {
-        "revision" : "f649b2b22c64f5a2bc3cb5ccb5c94f3a3ec852ce",
-        "version" : "0.1.0"
+        "revision" : "89b11e9993d35e4afb209b662f8f7a1b52db5f1e",
+        "version" : "0.2.1"
       }
     }
   ],

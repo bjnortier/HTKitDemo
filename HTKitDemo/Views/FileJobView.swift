@@ -49,12 +49,14 @@ struct FileJobView: View {
 
         }
         .onAppear {
-            task = job.start(
-                modelPath: try! getResourcePath(
-                    forResource: "ggml-tiny",
-                    ofType: "bin"
+            Task {
+                task = try await job.start(
+                    modelPath: try! getResourcePath(
+                        forResource: "ggml-tiny",
+                        ofType: "bin"
+                    )
                 )
-            )
+            }
         }
     }
 }

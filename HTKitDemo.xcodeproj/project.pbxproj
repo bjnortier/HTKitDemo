@@ -7,9 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1733D8692E86D2E000EDFB65 /* HTKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1733D8682E86D2E000EDFB65 /* HTKit */; };
 		1750FAA32E474DB000D310C9 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 1750FAA22E474DB000D310C9 /* LICENSE */; };
 		1750FAA52E474DC100D310C9 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 1750FAA42E474DC100D310C9 /* README.md */; };
-		17B20C632E4751FC00CFE52A /* HTKit in Frameworks */ = {isa = PBXBuildFile; productRef = 17B20C622E4751FC00CFE52A /* HTKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -73,7 +73,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				17B20C632E4751FC00CFE52A /* HTKit in Frameworks */,
+				1733D8692E86D2E000EDFB65 /* HTKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -144,7 +144,7 @@
 			);
 			name = HTKitDemo;
 			packageProductDependencies = (
-				17B20C622E4751FC00CFE52A /* HTKit */,
+				1733D8682E86D2E000EDFB65 /* HTKit */,
 			);
 			productName = SwishDemo;
 			productReference = 1700E4FB2DE4F442006947DD /* HTKitDemo.app */;
@@ -204,7 +204,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1630;
-				LastUpgradeCheck = 1640;
+				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					1700E4FA2DE4F442006947DD = {
 						CreatedOnToolsVersion = 16.3;
@@ -229,7 +229,7 @@
 			mainGroup = 1700E4F22DE4F442006947DD;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				17B20C612E4751F100CFE52A /* XCRemoteSwiftPackageReference "HTKit" */,
+				1733D8672E86D2D700EDFB65 /* XCRemoteSwiftPackageReference "HTKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1700E4FC2DE4F442006947DD /* Products */;
@@ -365,6 +365,7 @@
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -421,6 +422,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
@@ -436,8 +438,11 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = XWTF879W9X;
+				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = HTKitDemo/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
@@ -460,10 +465,11 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 2.0;
 			};
 			name = Debug;
@@ -479,8 +485,11 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = XWTF879W9X;
+				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = HTKitDemo/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
@@ -503,10 +512,11 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 2.0;
 			};
 			name = Release;
@@ -647,20 +657,20 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		17B20C612E4751F100CFE52A /* XCRemoteSwiftPackageReference "HTKit" */ = {
+		1733D8672E86D2D700EDFB65 /* XCRemoteSwiftPackageReference "HTKit" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/bjnortier/HTKit";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.1.0;
+				minimumVersion = 0.2.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		17B20C622E4751FC00CFE52A /* HTKit */ = {
+		1733D8682E86D2E000EDFB65 /* HTKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 17B20C612E4751F100CFE52A /* XCRemoteSwiftPackageReference "HTKit" */;
+			package = 1733D8672E86D2D700EDFB65 /* XCRemoteSwiftPackageReference "HTKit" */;
 			productName = HTKit;
 		};
 /* End XCSwiftPackageProductDependency section */
