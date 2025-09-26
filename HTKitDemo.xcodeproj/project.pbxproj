@@ -664,7 +664,7 @@
 			repositoryURL = "https://github.com/bjnortier/HTKit";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.2.1;
+				minimumVersion = 0.2.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
