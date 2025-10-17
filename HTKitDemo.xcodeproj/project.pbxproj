@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1733D8692E86D2E000EDFB65 /* HTKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1733D8682E86D2E000EDFB65 /* HTKit */; };
+		174857062EA26B7200914E63 /* HTKit in Frameworks */ = {isa = PBXBuildFile; productRef = 174857052EA26B7200914E63 /* HTKit */; };
 		1750FAA32E474DB000D310C9 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 1750FAA22E474DB000D310C9 /* LICENSE */; };
 		1750FAA52E474DC100D310C9 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 1750FAA42E474DC100D310C9 /* README.md */; };
 /* End PBXBuildFile section */
@@ -74,7 +74,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1733D8692E86D2E000EDFB65 /* HTKit in Frameworks */,
+				174857062EA26B7200914E63 /* HTKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -146,7 +146,7 @@
 			);
 			name = HTKitDemo;
 			packageProductDependencies = (
-				1733D8682E86D2E000EDFB65 /* HTKit */,
+				174857052EA26B7200914E63 /* HTKit */,
 			);
 			productName = SwishDemo;
 			productReference = 1700E4FB2DE4F442006947DD /* HTKitDemo.app */;
@@ -231,7 +231,7 @@
 			mainGroup = 1700E4F22DE4F442006947DD;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				1733D8672E86D2D700EDFB65 /* XCRemoteSwiftPackageReference "HTKit" */,
+				174857042EA26B6A00914E63 /* XCRemoteSwiftPackageReference "HTKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1700E4FC2DE4F442006947DD /* Products */;
@@ -659,20 +659,20 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		1733D8672E86D2D700EDFB65 /* XCRemoteSwiftPackageReference "HTKit" */ = {
+		174857042EA26B6A00914E63 /* XCRemoteSwiftPackageReference "HTKit" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/bjnortier/HTKit";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.2.2;
+				minimumVersion = 0.3.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		1733D8682E86D2E000EDFB65 /* HTKit */ = {
+		174857052EA26B7200914E63 /* HTKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 1733D8672E86D2D700EDFB65 /* XCRemoteSwiftPackageReference "HTKit" */;
+			package = 174857042EA26B6A00914E63 /* XCRemoteSwiftPackageReference "HTKit" */;
 			productName = HTKit;
 		};
 /* End XCSwiftPackageProductDependency section */

@@ -56,7 +56,9 @@ struct StreamingJobView: View {
                 modelPath: try! getResourcePath(
                     forResource: "ggml-tiny",
                     ofType: "bin"
-                )
+                ),
+                options: HTTranscriber.Options(printTimings: true)
+
             )
         }
     }
